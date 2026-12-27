@@ -1,4 +1,4 @@
-@use "../../styles/variables" as *;
+@use "../../styles/breakpoints" as *;
 @use "../../styles/chips" as chips;
 
 .tabHeader {
@@ -377,10 +377,9 @@
 
 .linkGrid {
   display: grid;
-  grid-template-columns: minmax(130px, 0.8fr) minmax(150px, 1fr) minmax(
-      220px,
-      1.4fr
-    ) auto;
+  grid-template-columns:
+    minmax(130px, 0.8fr) minmax(150px, 1fr) minmax(220px, 1.4fr)
+    auto;
   gap: 0.9rem;
   align-items: end;
 }
@@ -1246,8 +1245,8 @@
   }
 
   &[data-status="PAUSED"] {
-    color: color-mix(in srgb, var(--color-warning) 65%, var(--color-dark-main));
-    background: var(--color-warning-soft);
+    color: color-mix(in srgb, var(--color-accent) 65%, var(--color-dark-main));
+    background: var(--color-accent-soft);
   }
 
   &[data-status="CLOSED"] {
@@ -1388,10 +1387,9 @@
 
 .applicationRow {
   display: grid;
-  grid-template-columns: minmax(170px, 1.2fr) repeat(
-      3,
-      minmax(105px, auto)
-    ) minmax(175px, 0.65fr) auto;
+  grid-template-columns:
+    minmax(170px, 1.2fr) repeat(3, minmax(105px, auto))
+    minmax(175px, 0.65fr) auto;
   grid-template-areas: "candidate date requirements score status actions";
   gap: 0.75rem;
   align-items: center;

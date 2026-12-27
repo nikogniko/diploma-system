@@ -1,4 +1,4 @@
-@use "../../styles/variables" as *;
+@use "../../styles/breakpoints" as *;
 
 .container {
   width: min(100% - 2rem, 720px);

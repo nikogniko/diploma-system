@@ -1,4 +1,4 @@
-@use "../../styles/variables" as *;
+@use "../../styles/breakpoints" as *;
 @use "../../styles/chips" as chips;
 
 .tabHeader {
@@ -70,7 +70,10 @@
 
 .linkGrid {
   display: grid;
-  grid-template-columns: minmax(140px, 0.8fr) minmax(160px, 1fr) minmax(220px, 1.4fr) auto;
+  grid-template-columns: minmax(140px, 0.8fr) minmax(160px, 1fr) minmax(
+      220px,
+      1.4fr
+    ) auto;
   gap: 0.9rem;
   align-items: end;
 }
@@ -651,10 +654,16 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
 
   &:hover {
-    border-color: color-mix(in srgb, var(--color-primary) 42%, var(--color-border));
+    border-color: color-mix(
+      in srgb,
+      var(--color-primary) 42%,
+      var(--color-border)
+    );
     box-shadow: var(--shadow-sm);
   }
 
@@ -664,7 +673,11 @@
 
   &[data-inactive] {
     opacity: 0.72;
-    border-color: color-mix(in srgb, var(--color-danger) 45%, var(--color-border));
+    border-color: color-mix(
+      in srgb,
+      var(--color-danger) 45%,
+      var(--color-border)
+    );
   }
 }
 
@@ -681,7 +694,6 @@
   > * {
     min-width: 0;
   }
-
 }
 
 .applicationHeading {

@@ -197,11 +197,19 @@
   border-radius: var(--radius-sm);
 
   &[data-tone="success"] {
-    background: color-mix(in srgb, var(--color-secondary-soft) 70%, white);
+    background: color-mix(
+      in srgb,
+      var(--color-secondary-soft) 70%,
+      var(--color-surface)
+    );
   }
 
   &[data-tone="danger"] {
-    background: color-mix(in srgb, var(--color-danger-soft) 72%, white);
+    background: color-mix(
+      in srgb,
+      var(--color-danger-soft) 72%,
+      var(--color-surface)
+    );
   }
 }
 

@@ -1,11 +1,17 @@
-$breakpoint-mobile: 680px;
-
 :root {
   --color-primary: #6d28d9;
   --color-primary-hover: color-mix(in srgb, var(--color-primary) 86%, #000000);
-  --color-primary-soft: color-mix(in srgb, var(--color-primary) 10%, transparent);
+  --color-primary-soft: color-mix(
+    in srgb,
+    var(--color-primary) 10%,
+    transparent
+  );
   --color-secondary: #10b981;
-  --color-secondary-soft: color-mix(in srgb, var(--color-secondary) 12%, transparent);
+  --color-secondary-soft: color-mix(
+    in srgb,
+    var(--color-secondary) 12%,
+    transparent
+  );
   --color-accent: #e7ac1d;
   --color-accent-soft: color-mix(in srgb, var(--color-accent) 16%, transparent);
   --color-danger: #dc2626;
@@ -19,13 +25,18 @@ $breakpoint-mobile: 680px;
   --color-surface: #ffffff;
   --color-surface-warm: #e6ddd5;
   --color-border: color-mix(in srgb, var(--color-dark-muted) 28%, transparent);
-  --color-border-strong: color-mix(in srgb, var(--color-dark-muted) 48%, transparent);
+  --color-border-strong: color-mix(
+    in srgb,
+    var(--color-dark-muted) 48%,
+    transparent
+  );
 
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
-  --shadow-sm: 0 8px 22px color-mix(in srgb, var(--color-dark-main) 8%, transparent);
-  --shadow-md: 0 18px 46px color-mix(in srgb, var(--color-dark-main) 12%, transparent);
+  --shadow-sm: 0 8px 22px
+    color-mix(in srgb, var(--color-dark-main) 8%, transparent);
+  --shadow-md: 0 18px 46px
+    color-mix(in srgb, var(--color-dark-main) 12%, transparent);
   --layout-max: 1180px;
-  --breakpoint-mobile: #{$breakpoint-mobile};
 }
